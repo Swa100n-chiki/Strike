@@ -1,0 +1,16 @@
+name: Basic Workflow
+
+on: workflow_dispatch
+
+jobs:
+  greeting-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First message
+        run: echo "RR01!"
+
+      - name: System information
+        run: |
+          echo "Rustsm"
+          echo "GitHub Actions is working"
+          echo "ZadanIe Sdelano"
